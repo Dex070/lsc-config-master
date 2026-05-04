@@ -34,6 +34,8 @@ var settings = {
           direct: [4, 5, 6, 7]
         },
         types: [
+		  'Vs25DIP',
+		  'Vs25DIP2',
           'Vs2D',
           'Vs2D2',
           'Vs2D3',		  
